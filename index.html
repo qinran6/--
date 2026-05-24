@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopify Store — 商品展示</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23008060'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-weight='700' font-family='sans-serif'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#" class="logo" aria-label="首页">
+        <span class="logo__mark">S</span>
+        <span class="logo__text">Shopify Store</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link nav__link--active">首页</a></li>
+          <li><a href="#products" class="nav__link">商品</a></li>
+          <li><a href="#about" class="nav__link">关于</a></li>
+          <li><a href="#contact" class="nav__link">联系</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">
+        <span class="menu-btn__bar"></span>
+        <span class="menu-btn__bar"></span>
+        <span class="menu-btn__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner" id="home" aria-label="Banner">
+      <div class="banner__content container">
+        <p class="banner__eyebrow">2026 春季新品</p>
+        <h1 class="banner__title">发现你的理想家居</h1>
+        <p class="banner__subtitle">精选现代家具与灯具，为空间注入简约与温度。限时优惠，立即探索。</p>
+        <a href="#products" class="btn btn--primary banner__cta">立即选购</a>
+      </div>
+    </section>
+
+    <section class="products" id="products" aria-label="商品列表">
+      <div class="container">
+        <div class="products__header">
+          <div>
+            <h2 class="section-title">精选商品</h2>
+            <p class="section-desc">按标签筛选，找到最适合你的单品</p>
+          </div>
+          <div class="filter" role="group" aria-label="商品筛选">
+            <button class="filter__btn filter__btn--active" type="button" data-filter="all">全部</button>
+            <button class="filter__btn" type="button" data-filter="New">New</button>
+            <button class="filter__btn" type="button" data-filter="Hot">Hot</button>
+            <button class="filter__btn" type="button" data-filter="Sale">Sale</button>
+          </div>
+        </div>
+        <div class="products__grid" id="productsGrid" aria-live="polite">
+          <!-- 商品卡片由 JS 动态渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-label="关于我们">
+      <div class="container about__inner">
+        <h2 class="section-title">关于我们</h2>
+        <p class="about__text">我们致力于提供高品质、设计驱动的家居产品。每一件商品都经过精心挑选，兼顾美学与实用性。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__mark">S</span>
+        <span class="logo__text">Shopify Store</span>
+      </div>
+      <nav class="footer__nav" aria-label="页脚导航">
+        <a href="#home">首页</a>
+        <a href="#products">商品</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 Shopify Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
